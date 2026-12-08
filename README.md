@@ -12,6 +12,18 @@
 </p>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundations/heading.svg"><img src="assets/light/found-heading.svg" alt="Foundations: case studies built through structured programmes" width="100%"></picture>
+</p>
+<p align="center">
+  <a href="https://github.com/HP85-NL/Business-Insight-360"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundations/bi360.svg"><img src="assets/light/found-bi360.svg" alt="Business Insight 360 (Power BI): P&amp;L view in 3 seconds, previously hours of Excel" width="49%"></picture></a>
+  <a href="https://github.com/HP85-NL/Supply-chain-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundations/sci.svg"><img src="assets/light/found-sci.svg" alt="Supply Chain Intelligence (automation): 28.9% on-time-in-full found vs 70% target" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/HP85-NL/SQL-Portfolio-AtliQ-Hardware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundations/sql.svg"><img src="assets/light/found-sql.svg" alt="AtliQ Ad-Hoc Executive Insights (SQL): 10 leadership questions answered" width="49%"></picture></a>
+  <a href="https://github.com/HP85-NL/Excel-Business-Intelligence_Sales_and_Finance_Reporting_Pack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/foundations/excel.svg"><img src="assets/light/found-excel.svg" alt="Sales &amp; Finance Reporting Pack (Excel): 83% less monthly reporting time" width="49%"></picture></a>
+</p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit.svg"><img src="assets/light/toolkit.svg" alt="Toolkit – Data and SQL: SQL, PostgreSQL, MySQL, DuckDB, dbt. Analysis and ML: Python, pandas, XGBoost, Excel. BI and automation: Power BI, DAX, n8n, Supabase" width="100%"></picture>
 </p>
 
